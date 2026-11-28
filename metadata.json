@@ -1,0 +1,6 @@
+{
+  "name": "Sylvan Verge",
+  "description": "A hyper-realistic top-down 3D dark-green forest exploration game with miniature shallow depth-of-field, towering parallax canopy, and physically-based forest textures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
